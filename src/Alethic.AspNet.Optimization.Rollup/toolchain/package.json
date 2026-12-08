@@ -14,7 +14,7 @@
     "lightningcss-wasm": "1.33.0",
     "magic-string": "1.4.2",
     "sass": "1.105.1",
-    "terser": "5.51.2"
+    "terser": "5.51.3"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "*",
